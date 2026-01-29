@@ -21,7 +21,12 @@ This creates a local image named `moltbot:local`.
 https://raw.githubusercontent.com/thesammykins/moltbot_unraid/main/moltbot.xml
 ```
 
-3. Set `CLAWDBOT_GATEWAY_TOKEN` (required).
+3. Generate a token, then set `CLAWDBOT_GATEWAY_TOKEN` (required).
+
+```bash
+openssl rand -hex 32
+```
+
 4. Start the container and open the WebUI at `http://<unraid-ip>:18789/`.
 
 ## Notes
