@@ -1,6 +1,7 @@
 # Moltbot Unraid Template
 
 This repository provides an Unraid dockerMan v2 template for running the Moltbot Gateway.
+** Don't use me, I'm really not ready yet **
 
 ## Prerequisites
 
