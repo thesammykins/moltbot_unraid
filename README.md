@@ -22,7 +22,7 @@ Then change the template repository to `moltbot:local`.
 2. Use this template URL:
 
 ```
-https://raw.githubusercontent.com/thesammykins/moltbot_unraid/main/moltbot.xml
+https://raw.githubusercontent.com/thesammykins/moltbot_unraid/refs/heads/template/unraid-prebuilt/moltbot.xml
 ```
 
 3. Generate a token, then set `CLAWDBOT_GATEWAY_TOKEN` (required).
