@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>moltbot</Name>
+  <Repository>moltbot:local</Repository>
+  <Network>bridge</Network>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/thesammykins/moltbot_unraid/issues</Support>
+  <Project>https://docs.molt.bot/</Project>
+  <Overview>Runs the Moltbot Gateway on Unraid. Requires a locally built image (see ./docker-setup.sh in the Moltbot repo). Exposes port 18789 only. Legacy bridge port 18790 is not exposed; add a port mapping manually if needed. Set CLAWDBOT_GATEWAY_TOKEN for client access.</Overview>
+  <WebUI>http://[IP]:[PORT:18789]</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/thesammykins/moltbot_unraid/main/moltbot.xml</TemplateURL>
+  <Icon>/plugins/dynamix.docker.manager/images/question.png</Icon>
+  <ExtraParams>--restart unless-stopped --init</ExtraParams>
+  <PostArgs/>
+  <Config Name="Gateway Port" Target="18789" Default="18789" Mode="tcp" Description="Moltbot gateway port" Type="Port" Display="always" Required="true" Mask="false"/>
+  <Config Name="Appdata" Target="/home/node/.clawdbot" Default="/mnt/user/appdata/moltbot" Mode="rw" Description="Moltbot config and state" Type="Path" Display="always" Required="true" Mask="false"/>
+  <Config Name="Workspace" Target="/home/node/clawd" Default="/mnt/user/appdata/moltbot/workspace" Mode="rw" Description="Moltbot workspace" Type="Path" Display="always" Required="true" Mask="false"/>
+  <Config Name="Gateway Token" Target="CLAWDBOT_GATEWAY_TOKEN" Default="" Mode="" Description="Required token for gateway access" Type="Variable" Display="always" Required="true" Mask="true"/>
+  <Config Name="HOME" Target="HOME" Default="/home/node" Mode="" Description="Container HOME directory" Type="Variable" Display="advanced-hide" Required="false" Mask="false"/>
+  <Config Name="TERM" Target="TERM" Default="xterm-256color" Mode="" Description="Terminal type" Type="Variable" Display="advanced-hide" Required="false" Mask="false"/>
+  <Config Name="Claude AI Session Key" Target="CLAUDE_AI_SESSION_KEY" Default="" Mode="" Description="Optional Claude AI session key" Type="Variable" Display="advanced-hide" Required="false" Mask="true"/>
+  <Config Name="Claude Web Session Key" Target="CLAUDE_WEB_SESSION_KEY" Default="" Mode="" Description="Optional Claude web session key" Type="Variable" Display="advanced-hide" Required="false" Mask="true"/>
+  <Config Name="Claude Web Cookie" Target="CLAUDE_WEB_COOKIE" Default="" Mode="" Description="Optional Claude web cookie" Type="Variable" Display="advanced-hide" Required="false" Mask="true"/>
+</Container>
