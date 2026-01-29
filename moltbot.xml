@@ -1,12 +1,12 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>moltbot</Name>
-  <Repository>moltbot:local</Repository>
+  <Repository>ghcr.io/moltbot/moltbot:main</Repository>
   <Network>bridge</Network>
   <Privileged>false</Privileged>
   <Support>https://github.com/thesammykins/moltbot_unraid/issues</Support>
   <Project>https://docs.molt.bot/</Project>
-  <Overview>Runs the Moltbot Gateway on Unraid. Requires a locally built image (see ./docker-setup.sh in the Moltbot repo). Exposes port 18789 only. Legacy bridge port 18790 is not exposed; add a port mapping manually if needed. Generate a token (example: openssl rand -hex 32) and set CLAWDBOT_GATEWAY_TOKEN in the template.</Overview>
+  <Overview>Runs the Moltbot Gateway on Unraid using ghcr.io/moltbot/moltbot:main. Exposes port 18789 only. Legacy bridge port 18790 is not exposed; add a port mapping manually if needed. Generate a token (example: openssl rand -hex 32) and set CLAWDBOT_GATEWAY_TOKEN in the template. For local builds, change the repository to moltbot:local and build from the Moltbot repo.</Overview>
   <WebUI>http://[IP]:[PORT:18789]</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/thesammykins/moltbot_unraid/main/moltbot.xml</TemplateURL>
   <Icon>/plugins/dynamix.docker.manager/images/question.png</Icon>

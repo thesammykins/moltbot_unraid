@@ -4,13 +4,17 @@ This repository provides an Unraid dockerMan v2 template for running the Moltbot
 
 ## Prerequisites
 
-1. Build the Moltbot image locally from the Moltbot repo:
+The template uses the prebuilt image `ghcr.io/moltbot/moltbot:main`.
+
+### Optional: Local build
+
+If you prefer a local build, clone the Moltbot repo and run:
 
 ```bash
 ./docker-setup.sh
 ```
 
-This creates a local image named `moltbot:local`.
+Then change the template repository to `moltbot:local`.
 
 ## Install on Unraid
 
